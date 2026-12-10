@@ -6,6 +6,7 @@
 <title>JonasClean — Services de Ménage Premium</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garant:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/animations-pme.css?v=1">
 <style>
 :root {
   --bg:       #0c0c0e;
@@ -220,6 +221,13 @@ footer p{font-size:.75rem;color:var(--muted);font-weight:300}
   .contact-grid{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}
   .nav-links{display:none}.hero-badge{display:none}
 }
+
+/* Animations (css/animations-pme.css) : couleurs de JonasClean */
+:root{--ap-accent:var(--gold);--ap-fond:var(--gold);--ap-texte:var(--bg);--ap-halo:rgba(201,169,110,.14)}
+.nav-links .ap-deroule-btn{color:var(--muted)}
+.ap-bureau .nav-links .ap-deroule-menu{background:var(--bg2);border-color:var(--border)}
+.ap-bureau .nav-links .ap-deroule-menu a{color:var(--text);font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;font-weight:400}
+.ap-bureau .nav-links .ap-deroule-menu a:hover{color:var(--gold);background:rgba(201,169,110,.08)}
 </style>
 </head>
 <body>
@@ -231,7 +239,17 @@ footer p{font-size:.75rem;color:var(--muted);font-weight:300}
 <nav>
   <a href="#hero" class="nav-logo">Jonas<span>Clean</span></a>
   <div class="nav-links">
-    <a href="#services"     data-i18n="nav.services">Services</a>
+    <div class="ap-deroule">
+      <a href="#services"     data-i18n="nav.services">Services</a>
+      <button class="ap-deroule-btn" type="button" aria-expanded="false" aria-controls="menu-services" aria-label="Services"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></button>
+      <ul class="ap-deroule-menu" id="menu-services">
+        <li><a href="#service-1" data-i18n="s1.title">Ménage Résidentiel</a></li>
+        <li><a href="#service-2" data-i18n="s2.title">Bureaux &amp; Entreprises</a></li>
+        <li><a href="#service-3" data-i18n="s3.title">Nettoyage Approfondi</a></li>
+        <li><a href="#service-4" data-i18n="s4.title">Hôtellerie &amp; Airbnb</a></li>
+        <li><a href="#service-5" data-i18n="s5.title">Vitres &amp; Surfaces</a></li>
+      </ul>
+    </div>
     <a href="#why"          data-i18n="nav.why">Notre promesse</a>
     <a href="#pricing"      data-i18n="nav.pricing">Tarifs</a>
     <a href="#testimonials" data-i18n="nav.testi">Témoignages</a>
@@ -287,7 +305,7 @@ footer p{font-size:.75rem;color:var(--muted);font-weight:300}
     <p class="services-desc" data-i18n="serv.desc">Chaque prestation JonasClean est pensée pour répondre à vos exigences les plus élevées. Nous intervenons chez les particuliers, en entreprise et dans l'hôtellerie avec le même niveau de perfection.</p>
   </div>
   <div class="services-grid reveal">
-    <div class="service-card">
+    <div class="service-card" id="service-1">
       <img class="service-img" src="images/service1.avif" alt="Ménage résidentiel" loading="lazy"/>
       <div class="service-num">01</div>
       <span class="service-icon">🏠</span>
@@ -295,7 +313,7 @@ footer p{font-size:.75rem;color:var(--muted);font-weight:300}
       <p class="service-desc" data-i18n="s1.desc">Entretien régulier ou ponctuel de votre domicile. Dépoussiérage, sols, cuisines et salles de bain traités avec des produits haut de gamme et écologiques.</p>
       <div class="service-arrow">→</div>
     </div>
-    <div class="service-card">
+    <div class="service-card" id="service-2">
       <img class="service-img" src="images/service2.avif" alt="Bureaux et entreprises" loading="lazy"/>
       <div class="service-num">02</div>
       <span class="service-icon">🏢</span>
@@ -303,7 +321,7 @@ footer p{font-size:.75rem;color:var(--muted);font-weight:300}
       <p class="service-desc" data-i18n="s2.desc">Nettoyage de locaux professionnels, open spaces, salles de réunion et espaces communs. Interventions hors heures de bureau sur demande.</p>
       <div class="service-arrow">→</div>
     </div>
-    <div class="service-card">
+    <div class="service-card" id="service-3">
       <img class="service-img" src="images/service3.avif" alt="Nettoyage approfondi" loading="lazy"/>
       <div class="service-num">03</div>
       <span class="service-icon">✨</span>
@@ -311,7 +329,7 @@ footer p{font-size:.75rem;color:var(--muted);font-weight:300}
       <p class="service-desc" data-i18n="s3.desc">Grand ménage de printemps, remise en état après travaux ou avant emménagement. Chaque recoin traité avec une précision absolue.</p>
       <div class="service-arrow">→</div>
     </div>
-    <div class="service-card">
+    <div class="service-card" id="service-4">
       <img class="service-img" src="images/service4.avif" alt="Hôtellerie Airbnb" loading="lazy"/>
       <div class="service-num">04</div>
       <span class="service-icon">🏨</span>
@@ -319,7 +337,7 @@ footer p{font-size:.75rem;color:var(--muted);font-weight:300}
       <p class="service-desc" data-i18n="s4.desc">Remise en état entre locataires, rotation rapide, gestion du linge. Un standard hôtelier pour vos biens en location courte durée.</p>
       <div class="service-arrow">→</div>
     </div>
-    <div class="service-card">
+    <div class="service-card" id="service-5">
       <img class="service-img" src="images/service5.avif" alt="Vitres et surfaces" loading="lazy"/>
       <div class="service-num">05</div>
       <span class="service-icon">🪟</span>
@@ -327,7 +345,7 @@ footer p{font-size:.75rem;color:var(--muted);font-weight:300}
       <p class="service-desc" data-i18n="s5.desc">Nettoyage intérieur et extérieur de vitres, baies vitrées et surfaces vitrées pour une transparence et une luminosité parfaites.</p>
       <div class="service-arrow">→</div>
     </div>
-    <div class="service-card">
+    <div class="service-card" id="service-6">
       <img class="service-img" src="images/service6.avif" alt="Produits éco-responsables" loading="lazy"/>
       <div class="service-num">06</div>
       <span class="service-icon">🌿</span>
@@ -747,5 +765,6 @@ const obs=new IntersectionObserver((entries)=>{
 document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
 
 </script>
+<script src="js/animations-pme.js?v=1" data-cartes=".service-card, .pricing-card, .testi-card" data-boutons=".btn, .nav-cta" data-entete="nav" data-bureau="(min-width: 901px)" data-sans="apparition collant doux curseur"></script>
 </body>
 </html>
