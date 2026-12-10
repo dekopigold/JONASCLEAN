@@ -13,6 +13,7 @@ Site vitrine réalisé pour **JonasClean**, entreprise de services de ménage et
 ## Technique
 
 Site statique en HTML et CSS, responsive, hébergé sur GitHub Pages.
+- Animations : `css/animations-pme.css` et `js/animations-pme.js` (sans bibliothèque, environ 4 Ko compressés), réglés sur la balise `<script>` en bas de `index.html`. Ajoutés : bouton magnétique, halo doré et carte inclinée (services, tarifs, témoignages), menu déroulant des services sous « Services » (traduit FR/EN avec le reste), boutons qui s'enfoncent à l'appui, bouton retour en haut. Les effets liés à la souris ne tournent que sur ordinateur ; rien ne bouge si l'appareil demande moins d'animations. Le reste (curseur, menu collant, apparition, défilement doux, survol) existait déjà.
 
 ## Réalisation
 
